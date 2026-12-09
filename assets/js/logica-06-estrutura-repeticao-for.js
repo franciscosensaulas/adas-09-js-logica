@@ -15,9 +15,13 @@ function exemploOlaMundo() {
 }
 
 function solicitarCores() {
+    let cores = "";
     for (let indice = 0; indice < 4; indice = indice + 1) {
         let cor = prompt("Digite o nome da cor");
+
+        cores = cores + cor + " ";
     }
+    alert("Cores: " + cores);
 }
 
 function solicitarDadosAlunos() {
@@ -48,7 +52,7 @@ function calcularBonusSalario() {
     let quantidadeTrabalhaMais160 = 0;
     let quantidadeTemUnimed = 0, quantidadeNaoTemUnimed = 0;
 
-    for (let indice = 0; indice < 1; indice = indice + 1) {
+    for (let indice = 0; indice < 3; indice = indice + 1) {
         let nome = prompt("Digite o nome do colaborador").trim();
         let cargo = prompt("Digite o cargo [Junior/Pleno/Senior/Especialista]").toLowerCase().trim();
         let cpf = prompt("Digite o cpf").trim();
@@ -89,4 +93,32 @@ function calcularBonusSalario() {
         "\nQuantidade tem unimed: " + quantidadeTemUnimed + 
         "\nQuantidade não tem unimed: " + quantidadeNaoTemUnimed
     )
+}
+
+function descobrirMaisVelho(){
+    // Solicitar a idade para 5 pessoas e apresentar a idade da pessoa mais velha
+    let maiorIdade = 0;
+
+    for (let indice = 0; indice < 5; indice = indice + 1){
+        let idade = parseInt(prompt("Digite a idade"));
+
+        if(idade > maiorIdade){
+            maiorIdade = idade;
+        }
+    }
+
+    alert("Maior idade: " + maiorIdade);
+}
+
+function descobrirMenorIdade(){
+    let menorIdade = 9999999;
+
+    for(let indice = 0; indice < 5; indice = indice + 1){
+        let idade = parseInt(prompt("Digite a idade"));
+
+        if(idade < menorIdade){
+            menorIdade = idade;
+        }
+    }
+    alert("Menor idade: " + menorIdade);
 }
